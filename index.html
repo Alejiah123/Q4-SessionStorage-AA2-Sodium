@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Twistext</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="4 KOWENS" content="Word Scramble">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body class="indexBg">
+    <div class="playBox">
+        <header class="intro">-TWISTEXT-</header>
+        <br><br>
+    </div>
+
+    <section class="boxes">
+        <div class="info">
+            <h3>What is the game about?</h3>
+            <p>Twistext is a visual studio code game created by 4 scholars from PSHS-SRCKC. This enhances greater
+                vocabulary for players who’s interested into word guessing games. The game was inspired from an app
+                called “Wordscape”, a mobile game compatible for children and adults, even for the elderly. Twistext’s
+                goal is to challenge the player’s mind into thinking deeply of choosing the correct words to input and
+                to widen one’s vocabulary, and of course, for the players to have fun with the game. This game has a
+                pirate-like theme to make it more enjoyable and interesting, having the players as the pirate and has a
+                goal of collecting coins as much as possible.
+            </p>
+        </div>
+
+        <div class="tutorial">
+            <h3>How to play the Game?</h3>
+            <p>Twistext is a word scramble game where you guess the correct word from mixed-up letters. There are three
+                levels, Easy, Medium, and Hard, each containing 5 words! For each word, you’ll get to have a hint and an
+                alloted time of 30 seconds to think and type your answer. You then click the button “Check” to see if
+                you’ve got the correct answer, if yes, you’ll be given coins depending on your corresponding level (1
+                for Easy, 2 for Medium, 3 for Hard). Better think fast! wether you got it wrong or the timer has
+                finished, the game will then move to the next word without revealing the correct answer of the previous
+                round. You may also skip a round, BUT you won’t be able to get coins. Remember! Twistext has a
+                leaderboard, the player that has got the highest correct number of guesses and has finished the game
+                early, will be shown in the leaderboard. Better to finish them words each correctly but quickly!
+            </p>
+        </div>
+    </section>
+
+    <div class="button">
+        <button class="play" onclick="signPopup()">Play</button>
+    </div>
+
+    <div class="signPopup" id="signPopup">
+        <div class="sign">
+            <form name="game-form" action="game.html" onsubmit="return validateForm()">
+                <label for="username">Player Name:</label>
+                <input type="text" name="username" id="username" required>
+                <p>Your name should contain letters, underscores, and numbers.</p>
+
+                <br><br>
+
+                <button type="submit">Play</button>
+                <button type="button" onclick="closesignPopup()">Close</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

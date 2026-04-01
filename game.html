@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Twistext</title>
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="4 KOWENS" content="Word Scramble">
+        <link rel="stylesheet" href="style.css">
+
+    </head>
+
+    <body class="game">
+        <header class="title">-TWISTEXT-</header>
+
+        <p id="greetings" class="greetings"></p>
+        
+        <nav class="backbtn">
+            <a href="index.html" onclick="return askQuest()">Back</a>
+        </nav>
+
+        <br><br>
+        
+        <main class="play">
+            <section class="gameBox">
+                <div class="guess">
+                    <p>☀️Guess the Word!🤗</p>
+                </div>
+
+                <div class="level">
+                    <p class="levelNum">Level <span id="number"></span></p>
+                </div>
+
+                <div class="line"></div>
+                <br>
+
+                <p id="word"></p>
+
+                <div class="typeFrmuser">
+                    <p class="hint">Hint: <span></span></p>
+                    <input type="text" id="guess-inp" placeholder="Enter a guess">
+                </div>
+
+                <br>
+
+                <div class="buttons">
+                    <button type="button" onclick="checkBtn()" id="button1" >Check</button>
+                    <button type="button" onclick="refreshBtn()">Skip</button>
+                </div>
+
+                <p class="time">Time left: <span id="timeNum"></span></p>
+
+                <div class="scoring">
+                    <p>Coins: <span>0</span></p>
+                </div>
+
+                <div class="howToplay">
+                 <a href="about.html">how to play?</a>
+                </div>
+            </section>
+
+        </main>
+        <div class="popupBox">
+            <div class="popup">
+                <h1 class="popupMsg"></h1>
+                <button id="popupBtn"></button>
+            </div>
+        </div>
+        
+        <script src="script.js"></script>
+    </body>
+    <html>
+

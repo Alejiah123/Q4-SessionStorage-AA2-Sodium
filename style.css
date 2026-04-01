@@ -1,0 +1,449 @@
+/*home*/
+.indexBg {
+    background-image: url(Images/image2.jpg);
+    background-size: cover;  
+    background-repeat: no-repeat;
+}
+
+.playBox {
+    background-color: rgba(227, 206, 170, 0.737);
+}
+
+.playBox header {
+    font-size: 10rem;
+    font-family: Tahoma, sans-serif;
+    color: rgb(247, 170, 41);
+    text-align: center;
+    text-shadow: 3px 3px rgba(0, 0, 0, 0.728);
+    position: relative;
+    top: 30px;
+}
+
+.boxes {
+    display: flex;
+    gap: 10px;
+    margin-left: 15px;
+}
+
+.info, .tutorial {
+    margin-top: 25px;
+    background-color:  rgb(247, 170, 41);
+    border: 1px solid;
+    border-radius: 10px;
+    width: 600px;
+}
+
+.info h3, .info p, .tutorial h3, .tutorial p{
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+.button {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.button button {
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    color: black;
+    border: none;
+    border-radius: 560px;
+    border-style: double;
+    padding: 40px;
+    padding-right: 200px;
+    padding-left: 200px;
+    background-color: rgb(122, 206, 211);
+    font-size: 50px;
+    font-weight: bolder;
+    cursor: pointer;
+
+}
+
+.button button:hover {
+    background-color: rgb(206, 86, 18);
+    color: white;
+    transition: 0.3s;
+    transform: scale(1.05);    
+}
+
+/*SIGN POPUP*/
+.signPopup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%; 
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+
+.sign {
+    background-color: antiquewhite;
+    padding: 50px;
+    border-radius: 10px;
+    text-align: center;
+    font-family: Tahoma, sans-serif;
+    font-weight: bold;
+    width: 400px;
+}
+
+.sign p {
+    font-weight: lighter;
+}
+
+.sign button {
+    border: none;
+    border-radius: 560px;
+    border-style: double;
+    font-family: Tahoma, sans-serif;
+    background-color: rgb(122, 206, 211);
+    cursor: pointer;
+    padding: 15px;
+    padding-left: 25px;
+    padding-right: 25px; 
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+}
+
+.sign button:hover {
+    background-color: rgb(206, 86, 18);
+    color: white;
+    transition: 0.3s;
+    transform: scale(1.05);
+}
+
+.sign input {
+    border-radius: 5px;
+    border: none;
+    height: 30px;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bold;
+    text-align: center;
+}
+
+
+
+/*ABOUT*/
+.backbtns {
+    display: flex;
+    gap: 10px;
+    position: absolute;
+    top: 15px;
+    left: 20px;
+}
+
+.backbtns a{
+    background-color: rgb(122, 206, 211);
+    text-decoration: none;
+    padding: 20px;
+    font-family:'Courier New', Courier, monospace;
+    color: black;
+    border-radius: 560px; 
+    border-style: double;
+}
+
+.backbtns a:hover{
+    background-color: rgb(206, 86, 18);
+    color: white;
+    transition: 0.3s;
+    transform: scale(1.05)
+}
+
+ .Special {
+     background-color: rgb(247, 170, 41);
+     padding: auto;
+     position: relative;
+     letter-spacing: 20px;
+     text-align: center;
+     border-radius: 50px;
+     color: maroon;
+     padding: auto;
+     font-size: 60px;
+    
+
+ }
+
+ .bg {
+     background-color: rgb(227, 206, 170);
+     font-size: 25px;
+     font-family: Tahoma, sans-serif;
+     width: 500px;
+     position: relative;
+     bottom: 30px;
+    padding: 20px;
+    border-radius: 20px;
+ }
+
+ .bg1 {
+     background-color: rgb(227, 206, 170);
+     font-size: 25px;
+     font-family: Tahoma, sans-serif;
+     width: 500px;
+     position: relative;
+     bottom: 20px;
+     padding: 20px;
+    border-radius: 20px;
+ }
+
+ .aboutBg {
+     
+     background-size: cover;
+     background-repeat: no-repeat;
+ }
+
+ .app {
+     margin: 0;
+ }
+
+ #app {
+     height: 100vh;
+ }
+
+ .container {
+    bottom: 300px;
+     padding: 60px;
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+     gap: 50px;
+     background-image: url('Images/image3.jpg');
+     background-size: cover;
+     background-position: center;
+
+ }
+
+ .bottom {
+     display: grid;
+     grid-template-columns: repeat(2, 1fr);
+     gap: 30px;
+     align-content: center;
+
+     
+ }
+
+ .box1 {
+
+     width: 84%;
+     background-color: rgb(227, 206, 170);
+     padding: 20px;
+     border-radius: 30px;
+
+
+ }
+
+ .box2 {
+
+     width: 75%;
+     background-color: rgb(227, 206, 170);
+     padding: 20px;
+     border-radius: 30px;
+ }
+
+ .box3 {
+
+     width: 75%;
+     background-color: rgb(227, 206, 170);
+     padding: 20px;
+     border-radius: 30px;
+ }
+
+ .box4 {
+
+     width: 75%;
+     background-color: rgb(227, 206, 170);
+     padding: 20px;
+     border-radius: 30px;
+ }
+
+
+
+
+/*GAME*/
+.game {
+    background-image: url(Images/image1.jpg);
+    background-size: cover;    
+    background-repeat: no-repeat;
+}
+
+.backbtn a {
+    background-color: rgb(122, 206, 211);
+    color: black;
+    border-radius: 100px;
+    padding: 15px;
+    text-decoration: none;
+    font-family: 'Courier New', Courier, monospace;
+    position: absolute;
+    top: 10px;
+    box-shadow: 3px 3px rgba(0, 0, 0, 0.267);
+    border-style: double;
+}
+
+.backbtn a:hover {
+    background-color: rgb(206, 86, 18);
+    color: white;
+    transition: 0.3s;
+    transform: scale(1.05);
+}
+
+.title {
+    text-align: center;
+    font-size: 6rem;
+    font-family: Tahoma, sans-serif;
+    font-weight: bolder;
+    color: rgb(247, 170, 41);
+    text-shadow: 3px 3px rgba(0, 0, 0, 0.267);
+}
+
+.greetings {
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: bolder;
+    font-size: large;
+    background-color: rgb(247, 170, 41);
+    width: 500px;
+    text-align: center;
+    margin: 20px auto;
+    border-radius: 200px;
+    border: 1px solid black;
+    padding: 20px;
+}
+
+.gameBox {
+    background-color: rgba(47, 119, 120, 0.74);
+    border: 3.5px solid rgb(247, 170, 41);
+    border-radius: 5px;    
+    width: 550px;
+    margin-left: auto;
+    margin-right: auto;
+    margin-bottom: 100px;
+    padding: 45px;
+    padding-left: 100px;
+    padding-right: 100px;
+}
+
+#word {
+    text-align: center;
+    letter-spacing: 10px;
+    font-size: x-large;
+    font-weight: bold;
+}
+
+.gameBox p {
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.guess p {
+    font-size: 25px;
+    font-weight: 500;
+    text-align: center;
+    text-shadow: 3px 3px rgba(0, 0, 0, 0.267);
+}
+
+.level .levelNum {
+    text-align: center;
+    color: white;
+    font-weight: bold;
+}
+
+.line {
+    border-top: 1px solid rgb(40, 40, 40);
+}
+
+.typeFrmuser {
+    text-align: center;
+}
+
+
+/*User Input*/
+.typeFrmuser input {
+    font-size: large;
+    font-family: 'Courier New', Courier, monospace;
+    box-shadow: 2px 2px rgba(0, 0, 0, 0.267);
+    border: none;
+    border-radius: 5px;
+    height: 33px;
+}
+
+ /*Buttons*/
+.buttons {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+.buttons button {
+    border: none;
+    background-color: rgb(247, 170, 41);
+    box-shadow: 2px 2px rgba(0, 0, 0, 0.267);
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 10px;
+    width: 100px;
+    height: 50px;
+}
+.buttons button:hover {
+    background-color: rgb(90, 74, 46);
+    color: white;
+    transition: 0.3s;
+    transform: scale(1.05);
+}
+
+
+.howToplay a{
+    text-decoration: none;
+    color: black;
+    background-color: rgb(122, 206, 211);
+    padding: 5px;
+    border-radius: 5px;
+    box-shadow: 3px 3px rgba(0, 0, 0, 0.267);
+}
+.howToplay a:hover{
+    background-color: rgb(206, 86, 18);
+    color: white;
+    transition: 0.3s;
+    transform: scale(1.05);
+}
+
+/*pop-up*/
+.popupBox {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%; 
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    display: none;
+}
+
+.popup {
+    background-color: antiquewhite;
+    padding: 50px;
+    border-radius: 10px;
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    width: 400px;
+}
+
+.popup button {
+    background-color: rgb(122, 206, 211);
+    border: none;
+    padding: 15px;
+    margin-left: 5px;
+    font-family: 'Courier New', Courier, monospace;
+    box-shadow: 3px 3px rgba(0, 0, 0, 0.267);
+    border-radius: 3px;
+    cursor: pointer;
+}
+
+.popup button:hover {
+    background-color: rgb(206, 86, 18);
+    color: white;
+    transition: 0.3s;
+}
